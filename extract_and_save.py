@@ -12,7 +12,7 @@ try:
 except ImportError:
     COMPONENT_ID = "jidecimafobogahglicpmeajcaaaibib"
 
-CHANNELS = ["stable"]
+CHANNELS = ["stable", "beta", "dev", "canary"]
 
 def _load(path):
     try:
