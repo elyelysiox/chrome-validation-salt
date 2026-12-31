@@ -28,5 +28,6 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data.json
+          git add keys.json
           git diff --cached --quiet || git commit -m "chore: update salt $(date -u +%Y-%m-%d)"
           git push
