@@ -1,0 +1,100 @@
+{
+  "component": {
+    "current": {
+      "component_id": "jidecimafobogahglicpmeajcaaaibib",
+      "version": "2026.12.28.0",
+      "table_offset": "0x4b724",
+      "runtime_sha256": "6e777e9579d7a096a078f3229adda260e534fe664c046808ef4ab50a3f198e29",
+      "keys": [
+        "0c0f513XHqPKfMuThxu6V/Q5qbgwsEx9",
+        "cxHj+99hVuePgqy9jfNPjaDsYJfSIfJi",
+        "+lQ7vGuL//Uqh2HDXMFlSONTA0fBCC+c",
+        "jPeQe8T1LIIZZ2J3cn/mkntLQ8V+0hAS",
+        "9b4jddPu+mOlRMZR79KxSP39bicw8JSA",
+        "lUSbDmAUxgnBgG6aLscIyAlSe/xn5oGF",
+        "npXA1AQ1GES1QBUhbtHUpo3eHdiLYYIs",
+        "qWX5ATORzyoXdJAZySIbYfTg10rf6455",
+        "emlyrnEEu1sjZbYyOgPkcZ1e7jwPEtvt",
+        "8uv8zcb/4hFh4k1CKiqJkgbLzelD3CjR"
+      ],
+      "labels": [
+        "t0/0",
+        "t0/32",
+        "t1/0",
+        "t1/32",
+        "t2/0",
+        "t2/32",
+        "t3/0",
+        "t3/32",
+        "t4/0",
+        "t4/32"
+      ],
+      "date": "2026-12-31"
+    },
+    "history": [
+      {
+        "component_id": "jidecimafobogahglicpmeajcaaaibib",
+        "version": "2026.12.28.0",
+        "table_offset": "0x4b724",
+        "runtime_sha256": "6e777e9579d7a096a078f3229adda260e534fe664c046808ef4ab50a3f198e29",
+        "keys": [
+          "0c0f513XHqPKfMuThxu6V/Q5qbgwsEx9",
+          "cxHj+99hVuePgqy9jfNPjaDsYJfSIfJi",
+          "+lQ7vGuL//Uqh2HDXMFlSONTA0fBCC+c",
+          "jPeQe8T1LIIZZ2J3cn/mkntLQ8V+0hAS",
+          "9b4jddPu+mOlRMZR79KxSP39bicw8JSA",
+          "lUSbDmAUxgnBgG6aLscIyAlSe/xn5oGF",
+          "npXA1AQ1GES1QBUhbtHUpo3eHdiLYYIs",
+          "qWX5ATORzyoXdJAZySIbYfTg10rf6455",
+          "emlyrnEEu1sjZbYyOgPkcZ1e7jwPEtvt",
+          "8uv8zcb/4hFh4k1CKiqJkgbLzelD3CjR"
+        ],
+        "labels": [
+          "t0/0",
+          "t0/32",
+          "t1/0",
+          "t1/32",
+          "t2/0",
+          "t2/32",
+          "t3/0",
+          "t3/32",
+          "t4/0",
+          "t4/32"
+        ],
+        "date": "2026-12-31"
+      },
+      {
+        "component_id": "jidecimafobogahglicpmeajcaaaibib",
+        "version": "2026.12.21.0",
+        "table_offset": null,
+        "runtime_sha256": null,
+        "keys": [
+            "6w3DTAEVZjGGE0wyh3flWwvQMBGlv+tc",
+            "/j5KE4MTtF6CGdRR2u3nZzZEqbv6J56O",
+            "tlXbc/rIb1uo8oovbo4teaAsv8BtZa8O",
+            "KSRqtQa3RHZZ0CCzANUsV5ILFe7PDZCl",
+            "gp15qVRS5t0FL8QbQ2FiPRzdSVfZYs2D",
+            "cdPVawLmsFKfrPfeNdWj+b8FFXx9+leN",
+            "fa3PLTMYG8jMZ/GosLm2vkddzOuo3x66",
+            "5RMjRELJNnsfqJoNHCgeQ23Sub0ffAZM",
+            "Ggh7IaCSig1/+9C03RjbVRgnHxjrPHcG",
+            "jnvccdbkFFV/MBoZu8Y72P/4Ak2usUfb"
+        ],
+        "labels": [
+          "t0/0",
+          "t0/32",
+          "t1/0",
+          "t1/32",
+          "t2/0",
+          "t2/32",
+          "t3/0",
+          "t3/32",
+          "t4/0",
+          "t4/32"
+        ],
+        "date": "2026-12-31"
+      }
+    ]
+  },
+  "updated_at": "2026-12-31T09:39:18.009614+00:00"
+}
